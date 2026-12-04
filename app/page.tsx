@@ -30,7 +30,6 @@ import {
   popularCollections,
   ProductItem,
   smartHomeCollections,
-  topBrands,
 } from '@/lib/store-data';
 
 function PromoSlideshow({
@@ -469,30 +468,6 @@ export default function Home() {
                 <h3>{post.title}</h3>
                 <time>{post.date}</time>
               </article>
-            ))}
-          </div>
-        </section>
-
-        {/* 23. Brand Showcase: Top Brands You'll Love */}
-        <section className="section-block container">
-          <div className="section-header">
-            <h2 className="section-heading-h3">Top Brands You&apos;ll Love</h2>
-          </div>
-          <div className="brands-box">
-            {topBrands.map((brand) => (
-              <button
-                key={brand.name}
-                type="button"
-                className="brand-cell"
-                onClick={() => handleSelectQuery(brand.query)}
-              >
-                <span
-                  className="brand-tile-logo"
-                  style={{ backgroundColor: brand.bg, color: brand.color }}
-                >
-                  {brand.name}
-                </span>
-              </button>
             ))}
           </div>
         </section>
