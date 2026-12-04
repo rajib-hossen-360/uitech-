@@ -58,7 +58,7 @@ export function StoreHeader({
               <Link
                 href="/"
                 className="header-logo"
-                aria-label="webkyro home"
+                aria-label="Uitech home"
                 onClick={() => onSearchChange('')}
               >
                 <svg
@@ -70,17 +70,17 @@ export function StoreHeader({
                 >
                   <rect width="40" height="40" rx="9" fill="#00badb" />
                   <path
-                    d="M9.5 13L14.5 27L20 16.5L25.5 27L30.5 13"
+                    d="M12 11.5V21C12 25.8 15.55 29.2 20 29.2C24.45 29.2 28 25.8 28 21V17"
                     stroke="#ffffff"
-                    strokeWidth="3.2"
+                    strokeWidth="3.8"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                   />
-                  <circle cx="31.5" cy="9.5" r="2.5" fill="#1e2d7d" />
+                  <circle cx="28" cy="11.5" r="2.7" fill="#1e2d7d" />
                 </svg>
                 <span className="header-logo-text">
                   <strong>
-                    web<span className="logo-accent">kyro</span>
+                    Ui<span className="logo-accent">tech</span>
                   </strong>
                   <small>the gadget &amp; tech store</small>
                 </span>

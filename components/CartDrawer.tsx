@@ -108,7 +108,7 @@ export function CartDrawer({
               <p className="cart-tax-note">Demo checkout — taxes and free shipping included.</p>
               {checkoutDone ? (
                 <div className="cart-demo-success">
-                  Order preview confirmed! Thank you for shopping with webkyro.
+                  Order preview confirmed! Thank you for shopping with Uitech.
                 </div>
               ) : (
                 <button type="button" className="btn-primary btn-full" onClick={onCheckout}>

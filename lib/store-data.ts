@@ -114,19 +114,19 @@ export const IMG = {
 };
 
 export const dummyContact = {
-  brandName: 'webkyro',
+  brandName: 'Uitech',
   phone: '+1 (555) 019-2834',
   phoneHref: 'tel:+15550192834',
-  email: 'contact@webkyro.example',
-  emailHref: 'mailto:contact@webkyro.example',
+  email: 'contact@uitech.example',
+  emailHref: 'mailto:contact@uitech.example',
   address: '742 Demo Tech Avenue, Suite 404',
   location: 'Sample Innovation Park, Metro City 10001',
   hours: 'Mon - Fri, 9:00 AM - 6:00 PM',
   socials: [
-    { name: 'Instagram', handle: '@webkyro.demo', href: 'https://example.com/instagram/webkyro' },
-    { name: 'Facebook', handle: 'fb.com/webkyro.demo', href: 'https://example.com/facebook/webkyro' },
-    { name: 'YouTube', handle: 'youtube.com/@webkyro', href: 'https://example.com/youtube/webkyro' },
-    { name: 'X', handle: '@webkyro_demo', href: 'https://example.com/x/webkyro' },
+    { name: 'Instagram', handle: '@uitech.demo', href: 'https://example.com/instagram/uitech' },
+    { name: 'Facebook', handle: 'fb.com/uitech.demo', href: 'https://example.com/facebook/uitech' },
+    { name: 'YouTube', handle: 'youtube.com/@uitech', href: 'https://example.com/youtube/uitech' },
+    { name: 'X', handle: '@uitech_demo', href: 'https://example.com/x/uitech' },
   ],
 };
 
