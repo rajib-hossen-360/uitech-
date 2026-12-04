@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="earBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3c4048"/>
+      <stop offset="45%" stop-color="#1d1f24"/>
+      <stop offset="100%" stop-color="#0b0c0f"/>
+    </linearGradient>
+    <linearGradient id="earRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b929e"/>
+      <stop offset="50%" stop-color="#484d57"/>
+      <stop offset="100%" stop-color="#1f2228"/>
+    </linearGradient>
+    <linearGradient id="caseLid" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#383c44"/>
+      <stop offset="35%" stop-color="#1f2127"/>
+      <stop offset="100%" stop-color="#0d0e12"/>
+    </linearGradient>
+    <linearGradient id="caseBase" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a2d34"/>
+      <stop offset="50%" stop-color="#16181d"/>
+      <stop offset="100%" stop-color="#08090b"/>
+    </linearGradient>
+    <radialGradient id="shadowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#000000" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="#ffffff"/>
+
+  <!-- Left Open-Ear Earhook -->
+  <g filter="url(#softShadow)">
+    <path d="M 275 390 C 235 385 202 350 202 292 C 202 206 254 140 315 140 C 358 140 385 174 378 214 C 372 246 346 270 326 270 C 308 270 295 256 296 236 C 297 215 316 200 328 196 C 332 180 321 168 306 168 C 268 168 236 218 236 286 C 236 330 256 355 282 362 Z" fill="url(#earBody)"/>
+    <ellipse cx="322" cy="212" rx="34" ry="38" transform="rotate(-14 322 212)" fill="url(#earBody)" stroke="url(#earRim)" stroke-width="3"/>
+    <ellipse cx="322" cy="212" rx="20" ry="23" transform="rotate(-14 322 212)" fill="#15171b" stroke="#666d78" stroke-width="1.5"/>
+    <path d="M 262 350 C 254 340 248 326 248 308 L 282 315 C 282 332 287 346 294 358 Z" fill="#2c3038"/>
+  </g>
+
+  <!-- Right Open-Ear Earhook -->
+  <g filter="url(#softShadow)">
+    <path d="M 525 390 C 565 385 598 350 598 292 C 598 206 546 140 485 140 C 442 140 415 174 422 214 C 428 246 454 270 474 270 C 492 270 505 256 504 236 C 503 215 484 200 472 196 C 468 180 479 168 494 168 C 532 168 564 218 564 286 C 564 330 544 355 518 362 Z" fill="url(#earBody)"/>
+    <ellipse cx="478" cy="212" rx="34" ry="38" transform="rotate(14 478 212)" fill="url(#earBody)" stroke="url(#earRim)" stroke-width="3"/>
+    <ellipse cx="478" cy="212" rx="20" ry="23" transform="rotate(14 478 212)" fill="#15171b" stroke="#666d78" stroke-width="1.5"/>
+    <path d="M 538 350 C 546 340 552 326 552 308 L 518 315 C 518 332 513 346 506 358 Z" fill="#2c3038"/>
+  </g>
+
+  <!-- Charging Case Shadow -->
+  <ellipse cx="400" cy="648" rx="235" ry="34" fill="url(#shadowGrad)"/>
+
+  <!-- Charging Case -->
+  <g filter="url(#softShadow)">
+    <rect x="190" y="455" width="420" height="175" rx="76" fill="url(#caseBase)"/>
+    <rect x="190" y="446" width="420" height="106" rx="58" fill="url(#caseLid)"/>
+    <path d="M 218 475 C 280 452 520 452 582 475" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="4" stroke-linecap="round"/>
+    <rect x="200" y="546" width="400" height="3" fill="#090a0d"/>
+    <circle cx="400" cy="576" r="3.5" fill="#70f0ff"/>
+    <text x="400" y="505" text-anchor="middle" fill="#636975" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="4">AUDIO</text>
+  </g>
+</svg>
